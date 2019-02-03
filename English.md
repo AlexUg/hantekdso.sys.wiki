@@ -9,23 +9,15 @@ Hantek Software is 32-bit software, so '_drivers_dir_' must be directory contain
 After placing binaries to corresponding directories there must be done some configuration:
 ## Enabling dirver in Wine
 In Windows registry in key 'HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\' must be present registry key which describes the driver. For example (in REAGEDI4 format):
-`[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\HantekDSO]
-
+```[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\HantekDSO]
 "Description"="Hantek DSO Oscilloscope Driver"
-
 "DisplayName"="Hantek DSO Oscilloscope Driver"
-
 "ErrorControl"=dword:00000001
-
 "ImagePath"="C:\\windows\\syswow64\\drivers\\hantekdso.sys"
-
 "ObjectName"="LocalSystem"
-
 "PreshutdownTimeout"=dword:0002bf20
-
 "Start"=dword:00000002
-
-"Type"=dword:00000001`
+"Type"=dword:00000001```
 "ImagePath" is the path to fake driver DLL converted to 'Windows style'. 'Windows style'-ed drive "C:" corresponds 'WINEPREFIX/drive_c' in 'Linux-style'.
 ## Filling known devices database
 Driver uses 'known devices database'. This DB holds settings for known Hantek Oscilloscopes. DB placed in Windows registry as key 'HKEY_LOCAL_MACHINE\Software\Wow6432Node\Hantek\Devices'. For each known Oscilloscope there must be created key. Name for the key must corresponds to the name of device which uses original driver from Hantek Software. And must be defined values 'VendorID' and 'ProductID'.
