@@ -35,7 +35,7 @@ For example (in REAGEDI4 format):
 "ProductID"=dword:00006cde
 "Name"="Hantek 6074BD"
 ```
-## Software uplaoding
+## Software uploading
 Some Hantek Oscilloscopes may require upload additional software to device memory (such as Hantek DSO 6082BE). These software is included in original driver usually. And can be uploaded with 'fxload' utility. Automatic uploading may be performed using Udev:
 ```
 # Hantek Hantek6082BE
