@@ -24,7 +24,8 @@ In Windows registry in key 'HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services
 ## Filling known devices database
 Driver uses 'known devices database'. This DB holds settings for known Hantek Oscilloscopes. DB placed in Windows registry as key 'HKEY_LOCAL_MACHINE\Software\Wow6432Node\Hantek\Devices'. For each known Oscilloscope there must be created key. Name for the key must corresponds to the name of device which uses original driver from Hantek Software. And must be defined values 'VendorID' and 'ProductID'.
 For example (in REAGEDI4 format):
-`[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Hantek\Devices\D6081]
+```
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Hantek\Devices\D6081]
 "VendorID"=dword:000004b5
 "ProductID"=dword:00006081
 "Name"="Hantek 6082BE"
@@ -32,4 +33,5 @@ For example (in REAGEDI4 format):
 [HKEY_LOCAL_MACHINE\Software\Wow6432Node\Hantek\Devices\d6cde]
 "VendorID"=dword:000004b5
 "ProductID"=dword:00006cde
-"Name"="Hantek 6074BD"`
+"Name"="Hantek 6074BD"
+```
