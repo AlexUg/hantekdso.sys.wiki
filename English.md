@@ -1,0 +1,4 @@
+# Description
+This is the driver for [Wine](https://www.winehq.org/. With this driver You can using original [Hantek](http://hantek.com/en/index.html) Software for oscilloscopes which is ran by Wine.
+Build process creates two binaries: 'hantekdso.sys.fake' and 'hantekdso.sys.so'. First is the fake DLL, which must be present in _drivers_dir_ in corresponding WINEPREFIX directory. Second is the shared library for Linux, which must be present in _libraries_dir_ in Wine installation directory.
+Hantek Software is 32-bit software, so _drivers_dir_ must be directory containing 32-bit drivers for Windows. Usually this is WINEPREFIX/drive_c/windows/syswow64/drivers/. And so _libraries_dir_ must be containing 32-bit shared libraries in Win installation folder.
