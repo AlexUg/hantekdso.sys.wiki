@@ -22,7 +22,7 @@ In Windows registry in key 'HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services
 ```
 "ImagePath" is the path to fake driver DLL converted to 'Windows style'. 'Windows style'-ed drive "C:" corresponds 'WINEPREFIX/drive_c' in 'Linux-style'.
 ## Filling known devices database
-Driver uses 'known devices database'. This DB holds settings for known Hantek Oscilloscopes. DB placed in Windows registry as key 'HKEY_LOCAL_MACHINE\Software\Wow6432Node\Hantek\Devices'. For each known Oscilloscope there must be created key. Name for the key must corresponds to the name of device which uses original driver from Hantek Software. And must be defined values 'VendorID' and 'ProductID'.
+Driver uses 'known devices database'. This DB holds settings for known Hantek Oscilloscopes. DB placed in Windows registry as key 'HKEY_LOCAL_MACHINE\Software\Wow6432Node\Hantek\Devices'. For each known Oscilloscope there must be created key. Name of the key must corresponds to the name of device which uses original driver from Hantek Software. And key must contains values 'VendorID' and 'ProductID'.
 For example (in REAGEDI4 format):
 ```
 [HKEY_LOCAL_MACHINE\Software\Wow6432Node\Hantek\Devices\D6081]
